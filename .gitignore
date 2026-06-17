@@ -1,0 +1,7 @@
+# Ignore everything
+*
+
+# Whitelist only
+!.gitignore
+!get_configs.py
+!requirements.txt

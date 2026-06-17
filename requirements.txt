@@ -1,0 +1,18 @@
+# Target platform: WSL Ubuntu (Linux)
+
+# Standard dependencies
+bcrypt
+pynacl
+cryptography
+distro
+jinja2
+aiohttp
+pyopenssl
+python-gnupg
+requests
+
+# Proton VPN packages (namespace packages — installed via GitHub archives)
+# These share the `proton.*` namespace and must be installed in order:
+https://github.com/ProtonVPN/python-proton-core/archive/refs/tags/v0.2.0.zip
+https://github.com/ProtonVPN/python-proton-vpn-logger/archive/refs/tags/v0.2.1.zip
+https://github.com/ProtonVPN/python-proton-vpn-api-core/archive/refs/tags/v0.32.2.zip
