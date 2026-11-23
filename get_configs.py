@@ -49,7 +49,7 @@ from proton.vpn.session.session import VPNSession
 from proton.sso import ProtonSSO
 
 
-PROTONVPN_VERSION = "4.4.4"
+PROTONVPN_VERSION = "4.19.1"
 PROTONVPN_APP_VERSION = f"LinuxVPN_{PROTONVPN_VERSION}"
 USER_AGENT = (f"ProtonVPN/{PROTONVPN_VERSION} (Linux; {distro.name()}/{distro.version()})")
 
